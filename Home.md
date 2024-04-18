@@ -2,4 +2,4 @@
 
 02 [프로세스와 스레드](https://github.com/QuaRang1225/til-os/wiki/02-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80-%EC%8A%A4%EB%A0%88%EB%93%9C)
 
-03 [교착상태](https://github.com/QuaRang1225/til-os/wiki/05-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C#chapter01-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C%EB%9E%80)
+03 [교착상태](https://github.com/QuaRang1225/til-os/wiki/05-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C)
